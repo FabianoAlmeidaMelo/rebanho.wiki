@@ -18,4 +18,6 @@ make
 ```
 [O problema ](https://github.com/FabianoAlmeidaMelo/rebanho/wiki/O-Problema)
 
+[Git Clone e configurações do projeto](https://github.com/FabianoAlmeidaMelo/rebanho/wiki/Git-Clone-e-configura%C3%A7%C3%B5es-do-projeto)
+
 [Melhorias](https://github.com/FabianoAlmeidaMelo/rebanho/wiki/Melhorias-que-eu-faria-se-houvesse-tempo)
