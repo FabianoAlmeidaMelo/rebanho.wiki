@@ -17,3 +17,5 @@ cd repositorio
 make
 ```
 [O problema ](https://github.com/FabianoAlmeidaMelo/rebanho/wiki/O-Problema)
+
+[Melhorias](https://github.com/FabianoAlmeidaMelo/rebanho/wiki/Melhorias-que-eu-faria-se-houvesse-tempo)
