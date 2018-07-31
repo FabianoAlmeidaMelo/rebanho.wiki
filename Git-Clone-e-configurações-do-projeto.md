@@ -39,7 +39,7 @@ STATICFILES_STORAGE=
 ```
 
 
-`posição do .env`
+posição do arquivo **.env**
 
 ```
 ├── rebanho
