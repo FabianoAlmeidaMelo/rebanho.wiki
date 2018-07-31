@@ -38,6 +38,23 @@ STATICFILES_STORAGE=
 
 ```
 
+
+`posição do .env`
+
+```
+├── rebanho
+    └── rebanho
+        ├── media
+        ├── README.md
+        └── rebanho
+            ├── aws_storage_classes.py
+            ├── manage.py
+            ├── media
+            ├── rebanho
+            │   ├── core
+            │   ├── /*.env
+            │   ├── /*.settings.py
+```
 Crie um virtualenv com python 3.5
 
 `mkvirtualenv jetbov -p python3.5`
