@@ -87,3 +87,12 @@ GRANT
 ##  OBS: esse user owner será o mesmo no settings do projeto
 
 ```
+Rode as migrações:
+
+`python manage.py migrate`
+
+carregue as fixtures
+
+`python manage.py loaddata core`
+
+`python manage.py loaddata propriedades`
