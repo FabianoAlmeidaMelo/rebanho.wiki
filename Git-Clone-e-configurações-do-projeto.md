@@ -48,7 +48,7 @@ CREATE EXTENSION
 
 ALTER DATABASE jetbovgis OWNER TO seu_user;                ***** Se ainda não tiver um user crie e de os previlégios:
 
-jetbovgis=# CREATE USER fabiano WITH PASSWORD 'seu_user';
+jetbovgis=# CREATE USER seu_user WITH PASSWORD 'sua_senhar';
 jetbovgis=# GRANT ALL PRIVILEGES ON DATABASE "jetbovgis" to seu_user;
 GRANT
 
