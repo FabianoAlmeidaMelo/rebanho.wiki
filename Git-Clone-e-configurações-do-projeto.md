@@ -4,7 +4,7 @@ Esse arquivo ainda não está completo, estou **fazendo ...**
 Clone o projeto na pasta dos seus projetos:
 exemplo: 
 
-`# cd /home/fabiano/projetos git clone https://github.com/FabianoAlmeidaMelo/rebanho.git`
+`cd /home/fabiano/projetos git clone https://github.com/FabianoAlmeidaMelo/rebanho.git`
 
 Crie um virtualenv com python 3.5
 
