@@ -1,15 +1,17 @@
 Esse arquivo ainda não está completo, estou **fazendo ...**
 
-```
-# Clone o projeto na pasta dos seus projetos:
-# exemplo: 
-```
+
+Clone o projeto na pasta dos seus projetos:
+exemplo: 
 
 `# cd /home/fabiano/projetos git clone https://github.com/FabianoAlmeidaMelo/rebanho.git`
 
-```
+Crie um virtualenv com python 3.5
+
+`mkvirtualenv jetbov -p python3.5`
+
+
 CRIAÇÃO DO BD (partindo do princípio que você já está com o postgres instalado)
-```
 
 ```
 ##     na linha de comando do shell, acesse com o usuário postgres:
