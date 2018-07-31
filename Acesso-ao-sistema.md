@@ -13,3 +13,7 @@ Para fazer login e e acessar o sistema pela interface web, usuário proprietári
 `username: falmeidamelo@uol.com.br password: 1`
 
 se não usou a mesma secretkey do exemplo de arquivo .env, terá de setar nova senha
+
+Testes:
+
+`python manage.py test`
