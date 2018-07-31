@@ -59,6 +59,10 @@ Crie um virtualenv com python 3.5
 
 `mkvirtualenv jetbov -p python3.5`
 
+Com o virtualenv ativo, acesse a pasta requirements e rode o comando:
+
+`pip install -r base.txt`
+
 
 CRIAÇÃO DO BD (partindo do princípio que você já está com o postgres instalado)
 
