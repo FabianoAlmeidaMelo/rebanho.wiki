@@ -10,4 +10,6 @@ consulta às pesagens de uma Fazenda passando o CNPJ
 
 usuário proprietário de Fazenda:
 
-`username: falmeidamelo@uol.com.br password: 1  `
+`username: falmeidamelo@uol.com.br password: 1`
+
+se não usou a mesma secretkey do exemplo de arquivo .env, terá de setar nova senha
