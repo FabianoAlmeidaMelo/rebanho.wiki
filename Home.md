@@ -22,5 +22,5 @@ make
 
 [Acesso ao sistema](https://github.com/FabianoAlmeidaMelo/rebanho/wiki/Acesso-ao-sistema)
 
-[Melhorias que eu faria](https://github.com/FabianoAlmeidaMelo/rebanho/wiki/Melhorias-que-eu-faria-se-houvesse-tempo)
-_se houvesse tempo_
+[Melhorias que eu faria se houvesse tempo](https://github.com/FabianoAlmeidaMelo/rebanho/wiki/Melhorias-que-eu-faria-se-houvesse-tempo)
+
