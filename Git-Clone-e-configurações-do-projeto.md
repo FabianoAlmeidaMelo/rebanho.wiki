@@ -6,6 +6,38 @@ exemplo:
 
 `cd /home/fabiano/projetos git clone https://github.com/FabianoAlmeidaMelo/rebanho.git`
 
+Você vai precisar de uma arquivo chamado **.env**, que não é versionado:
+(se usar a mesma chave, as senhas dos users das fixtures funcinarão)
+
+```
+SECRET_KEY==ve=gli%pi@)@lbot&_g94ddgyye3)a&lwwamoa6xz5!w4oinfg
+DEBUG=True
+
+ALLOWED_HOSTS=127.0.0.1, .localhost, .
+
+DATABASE_NAME=jetbovgis
+DATABASE_USER=seu_user
+DATABASE_PASS=sua_senha
+DATABASE_HOST=localhost
+DATABASE_PORT=5432
+DATABASE_ENGINE=django.db.backends.postgresql_psycopg2
+
+EMAIL_BACKEND=django.core.mail.backends.console.EmailBackend
+EMAIL_HOST=localhost
+EMAIL_PORT=25
+EMAIL_USE_TLS=False
+EMAIL_HOST_USER=
+EMAIL_HOST_PASSWORD=
+
+#AWS S3
+DEFAULT_FILE_STORAGE=
+AWS_ACCESS_KEY_ID=
+AWS_SECRET_ACCESS_KEY=
+AWS_STORAGE_BUCKET_NAME=
+STATICFILES_STORAGE=
+
+```
+
 Crie um virtualenv com python 3.5
 
 `mkvirtualenv jetbov -p python3.5`
