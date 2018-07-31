@@ -20,14 +20,7 @@ make
 
 [Git Clone e configurações do projeto](https://github.com/FabianoAlmeidaMelo/rebanho/wiki/Git-Clone-e-configura%C3%A7%C3%B5es-do-projeto)
 
-```
-python manage.py loaddata core
-python manage.py loaddata propriedades
-
-consulta às pesagens de uma Fazenda passando o CNPJ
-
-http://localhost:8000/api-pesagens/61675372000102/
-```
+[Acesso ao sistema](https://github.com/FabianoAlmeidaMelo/rebanho/wiki/Acesso-ao-sistema)
 
 [Melhorias que eu faria](https://github.com/FabianoAlmeidaMelo/rebanho/wiki/Melhorias-que-eu-faria-se-houvesse-tempo)
 _se houvesse tempo_
