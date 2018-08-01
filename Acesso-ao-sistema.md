@@ -8,6 +8,8 @@ Para fazer login e e acessar o sistema pela interface web, usuário proprietári
 
 `username: falmeidamelo@uol.com.br password: 1`
 
+------------------------------------------------------------------
+
 consulta às pesagens de uma Fazenda passando apenas o **CNPJ** (browser)
 
 `http://localhost:8000/api-cnpj_pesagens_list/61675372000102/`
@@ -16,16 +18,18 @@ Ou usando **http** no terminal:
 
 `http http://localhost:8000/api-cnpj_pesagens_list/61675372000102/`
 
-consulta às pesagens de uma animal, passando o brinco e fazendo login (via terminal com **http**):
+-------------------------------------------------------------------
+
+consulta às pesagens de uma animal, passando o **brinco e fazendo login** (via terminal com **http**):
 
 `http -a falmeidamelo@uol.com.br:1 GET http://localhost:8000/api-brinco_auth_pesagens_list/FVC12345/`
 
 
-consulta de pesagem de animal, pelo brinco, passando a url no browser, estando **logado** no sistema:
+consulta de pesagem de animal, **pelo brinco**, passando a url no browser, estando **logado** no sistema:
 
-`http -a falmeidamelo@uol.com.br:1 GET http://localhost:8000/api-brinco_auth_pesagens_list/FVC12345/`
+`http://localhost:8000/api-brinco_auth_pesagens_list/FVC12345/`
 
-
+------------------------------------------------------------------
 se não usou a mesma secretkey do exemplo de arquivo .env, terá de setar nova senha
 
 Testes:
