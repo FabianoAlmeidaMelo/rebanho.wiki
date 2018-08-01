@@ -7,7 +7,7 @@ exemplo:
 `cd /home/fabiano/projetos git clone https://github.com/FabianoAlmeidaMelo/rebanho.git`
 
 Você vai precisar de uma arquivo chamado **.env**, que não é versionado
-(se usar a mesma chave, as senhas dos users das fixtures funcionarão), exemplo:
+(se usar a mesma SECRET_KEY, as senhas dos users das fixtures funcionarão), exemplo:
 
 ```
 SECRET_KEY==ve=gli%pi@)@lbot&_g94ddgyye3)a&lwwamoa6xz5!w4oinfg
