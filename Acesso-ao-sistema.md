@@ -6,7 +6,7 @@ python manage.py loaddata propriedades
 ```
 consulta às pesagens de uma Fazenda passando o **CNPJ**
 
-`http://localhost:8000/api-pesagens_list/61675372000102/`
+`http://localhost:8000/api-cnpj_pesagens_list/61675372000102/`
 
 Para fazer login e e acessar o sistema pela interface web, usuário proprietário de Fazenda:
 
