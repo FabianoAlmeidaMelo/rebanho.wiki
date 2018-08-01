@@ -20,11 +20,8 @@ consulta às pesagens de uma animal, passando o brinco e fazendo login (via term
 
 `http -a falmeidamelo@uol.com.br:1 GET http://localhost:8000/api-brinco_auth_pesagens_list/FVC12345/`
 
-Para fazer login e e acessar o sistema pela interface web, usuário proprietário de Fazenda:
 
-`username: falmeidamelo@uol.com.br password: 1`
-
-consulta passando a url no browser, estando logado no sistema:
+consulta de pesagem de animal, pelo brinco, passando a url no browser, estando **logado** no sistema:
 
 `http -a falmeidamelo@uol.com.br:1 GET http://localhost:8000/api-brinco_auth_pesagens_list/FVC12345/`
 
