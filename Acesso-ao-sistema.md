@@ -30,7 +30,15 @@ consulta de pesagem de animal, **pelo brinco**, passando a url no browser, estan
 `http://localhost:8000/api-brinco_auth_pesagens_list/FVC12345/`
 
 ------------------------------------------------------------------
+
+Consulta as pesagens de um animal, passando apenas o **brinco** e o **token** , no terminal com o **curl**
+
+`curl -X GET http://127.0.0.1:8000/api-brinco_token_pesagens_list/FVC12345/ -H 'Authorization: Token 3f15cf9ae7777197d0d2ed017b3d39f44fe34468'`
+
+------------------------------------------------------------------
+
 se não usou a mesma secretkey do exemplo de arquivo .env, terá de setar nova senha
+
 
 Testes:
 
